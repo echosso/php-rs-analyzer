@@ -72,19 +72,7 @@ If **proc_open is available, the tool will automatically generate a fully workin
 
 ---
 
-# 📸 Sample Payload Output  
-
-![Output](https://github.com/echosso/php-rs-analyzer/blob/main/screenshots/sample-output.png)
-
----
-
 # 🛠 Installation
-
-### Install via pip
-
-```
-pip install php-rs-analyzer
-```
 
 ### Install from source
 
