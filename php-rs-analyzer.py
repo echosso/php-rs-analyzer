@@ -355,7 +355,7 @@ def main():
     # Handle update check
     if args.check_updates:
         try:
-            r = requests.get("https://api.github.com/repos/echoosso/php-rs-analyzer/releases/latest")
+            r = requests.get("https://api.github.com/repos/echosso/php-rs-analyzer/releases/latest")
             if r.status_code == 200:
                 latest = r.json().get("tag_name")
                 if latest != VERSION:
